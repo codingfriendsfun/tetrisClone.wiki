@@ -2,6 +2,6 @@
 
 ## Buttons
 * menu button
-* > Asset:
-* > Click animation asset:
-* > Click speed: 
+    * Asset:
+    * Click animation asset:
+    * Click speed: 
