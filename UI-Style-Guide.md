@@ -11,5 +11,8 @@
     * Click speed: 
 
 ## Icons
-* pause icon
-    * Asset: 
+* Pause icon - to show at top of screen when game is paused
+    * Asset: [Pause.png] (https://github.com/codingfriendsfun/tetrisClone/blob/b6dec680920389f67da0731ee7782db9dfd8b6ca/Resources/Pause.png)
+
+* Arrow key image - to show controls
+    * Asset: [arrow.png] (https://github.com/codingfriendsfun/tetrisClone/blob/b6dec680920389f67da0731ee7782db9dfd8b6ca/Resources/arrow.png)
