@@ -5,10 +5,7 @@
     * Asset: [Bck.png](https://github.com/codingfriendsfun/tetrisClone/blob/b6dec680920389f67da0731ee7782db9dfd8b6ca/Resources/Bck.png)
 
 ## Buttons
-* menu button
-    * Asset:
-    * Click animation asset:
-    * Click speed: 
+All buttons created through Pygame (like buttons were for Alien Invasion) 
 
 ## Icons
 * Pause icon - to show at top of screen when game is paused
@@ -20,3 +17,9 @@
 ## Tetrominos
 * Ghost tetromino - to show where current tetromino will fall
     * Asset: [puzzle_elements_png/selectorA.png](https://github.com/codingfriendsfun/tetrisClone/blob/b6dec680920389f67da0731ee7782db9dfd8b6ca/Resources/puzzle_elements_png/selectorA.png)
+* Yellow tetromino - building block for yellow shapes
+    * Asset: [puzzle_elements_png/element_yellow_square.png](https://github.com/codingfriendsfun/tetrisClone/blob/b6dec680920389f67da0731ee7782db9dfd8b6ca/Resources/puzzle_elements_png/element_yellow_square.png)
+* Red tetromino - building block for red shapes
+    * Asset: [puzzle_elements_png/element_red_square.png](https://github.com/codingfriendsfun/tetrisClone/blob/b6dec680920389f67da0731ee7782db9dfd8b6ca/Resources/puzzle_elements_png/element_red_square.png)
+* Purple tetromino - building block for purple shapes
+    * Asset: [puzzle_elements_png/element_purple_square.png](https://github.com/codingfriendsfun/tetrisClone/blob/b6dec680920389f67da0731ee7782db9dfd8b6ca/Resources/puzzle_elements_png/element_purple_square.png)
