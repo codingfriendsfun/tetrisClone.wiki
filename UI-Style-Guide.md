@@ -16,3 +16,7 @@
 
 * Arrow key image - to show controls
     * Asset: [arrow.png](https://github.com/codingfriendsfun/tetrisClone/blob/b6dec680920389f67da0731ee7782db9dfd8b6ca/Resources/arrow.png)
+
+## Tetrominos
+* Ghost tetromino - to show where current tetromino will fall
+    * Asset: [puzzle_elements_png/selectorA.png](https://github.com/codingfriendsfun/tetrisClone/blob/b6dec680920389f67da0731ee7782db9dfd8b6ca/Resources/puzzle_elements_png/selectorA.png)
