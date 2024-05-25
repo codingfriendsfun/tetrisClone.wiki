@@ -23,3 +23,9 @@ All buttons created through Pygame (like buttons were for Alien Invasion)
     * Asset: [puzzle_elements_png/element_red_square.png](https://github.com/codingfriendsfun/tetrisClone/blob/b6dec680920389f67da0731ee7782db9dfd8b6ca/Resources/puzzle_elements_png/element_red_square.png)
 * Purple tetromino - building block for purple shapes
     * Asset: [puzzle_elements_png/element_purple_square.png](https://github.com/codingfriendsfun/tetrisClone/blob/b6dec680920389f67da0731ee7782db9dfd8b6ca/Resources/puzzle_elements_png/element_purple_square.png)
+* Green tetromino - building block for green shapes
+    * Asset: [puzzle_elements_png/element_green_square.png](https://github.com/codingfriendsfun/tetrisClone/blob/b6dec680920389f67da0731ee7782db9dfd8b6ca/Resources/puzzle_elements_png/element_green_square.png)
+* Blue tetromino - building block for blue shapes
+    * Asset: [puzzle_elements_png/element_blue_square.png](https://github.com/codingfriendsfun/tetrisClone/blob/b6dec680920389f67da0731ee7782db9dfd8b6ca/Resources/puzzle_elements_png/element_blue_square.png)
+* Gray tetromino - spare building block
+    * Asset: [puzzle_elements_png/element_gray_square.png](https://github.com/codingfriendsfun/tetrisClone/blob/b6dec680920389f67da0731ee7782db9dfd8b6ca/Resources/puzzle_elements_png/element_grey_square.png)
