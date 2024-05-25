@@ -8,8 +8,8 @@
 All buttons created through Pygame (like buttons were for Alien Invasion) 
 
 ## Font
-BlackOps font (open license)
-    * Font File: _to be added once PR12 is merged_
+BlackOpsOne font (open license)
+* Font File: [BlackOpsOne-Regular.ttf](https://github.com/codingfriendsfun/tetrisClone/blob/b427c3b60629e5d99927300fcea20a8a43f782f4/Resources/fonts/BlackOpsOne-Regular.ttf)
 
 ## Icons
 * Pause icon - to show at top of screen when game is paused
