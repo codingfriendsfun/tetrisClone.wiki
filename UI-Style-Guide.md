@@ -7,6 +7,10 @@
 ## Buttons
 All buttons created through Pygame (like buttons were for Alien Invasion) 
 
+## Font
+BlackOps font (open license)
+    * Font File: _to be added once PR12 is merged_
+
 ## Icons
 * Pause icon - to show at top of screen when game is paused
     * Asset: [Pause.png](https://github.com/codingfriendsfun/tetrisClone/blob/b6dec680920389f67da0731ee7782db9dfd8b6ca/Resources/Pause.png)
