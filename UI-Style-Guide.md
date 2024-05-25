@@ -2,7 +2,7 @@
 
 ## Background
 * background for game to show on
-    * Asset: [Bck.png](https://github.com/codingfriendsfun/tetrisClone/blob/b6dec680920389f67da0731ee7782db9dfd8b6ca/Resources/Bck.png)
+    * Asset: [Bck_revised.png](https://github.com/codingfriendsfun/tetrisClone/blob/b427c3b60629e5d99927300fcea20a8a43f782f4/Resources/Bck_revised.png)
 
 ## Buttons
 All buttons created through Pygame (like buttons were for Alien Invasion) 
