@@ -9,7 +9,7 @@
 
 
 ## Buttons
-All buttons created through Pygame (like buttons were for Alien Invasion) 
+All buttons created through pygame_menu (example in game_menu_ui.py) 
 
 ## Font
 BlackOpsOne font (open license)
