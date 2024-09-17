@@ -5,6 +5,8 @@
     * Asset: [Bck_revised.png](https://github.com/codingfriendsfun/tetrisClone/blob/b427c3b60629e5d99927300fcea20a8a43f782f4/Resources/Bck_revised.png)
 * Square to use to make grid across tetromino board
     * Asset: [grid_square.png](https://github.com/codingfriendsfun/tetrisClone/blob/b427c3b60629e5d99927300fcea20a8a43f782f4/Resources/grid_square.png)
+* Plan for background created by Kristin: [Discord Link](https://discord.com/channels/1198010803887018124/1241841257412558959/1243730967777247272)
+
 
 ## Buttons
 All buttons created through Pygame (like buttons were for Alien Invasion) 
